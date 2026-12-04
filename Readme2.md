@@ -10,7 +10,8 @@ Najważniejsze podzespoły:
 - RAM: 32 Gb
 - Dysk: 1TB SSD
 
-### Rankiing podzespołów
+### Ranking podzespołów
+---
 
 | Podzespół | Producent|
 |---|---|
@@ -19,10 +20,13 @@ Najważniejsze podzespoły:
 |RAM|Kingston|
 
 ### Zdjęcie komputera
+---
+---
 
-![Zdjęcie komputera](https://picsum.photos/800/450)
+![Zdjęcie komputera](https://picsum.photos/id/0/400)
 
 ### Przydatne strony
+---
 
 - [Google](https://www.google.com)
 - [Wikipedia](https://pl.wikiperdia.org)
@@ -30,9 +34,7 @@ Najważniejsze podzespoły:
 ### Ważna informacja
 
 > Dobry komputer to podstawa!
-
+---
 **Markdown jest świetny!**
 
 *To przykład kursywy.*
-
---- 
